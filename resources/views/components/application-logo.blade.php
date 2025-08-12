@@ -1,0 +1,1 @@
+<img src="{{ asset('Medium-Logo.png') }}" class="h-14" alt="">
